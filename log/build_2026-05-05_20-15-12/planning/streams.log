@@ -1,0 +1,26 @@
+[0.173s] Invoking command in '/home/xxz/planning_with_ROS2_course/build/planning': CMAKE_PREFIX_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64 /usr/bin/cmake --build /home/xxz/planning_with_ROS2_course/build/planning -- -j32 -l32
+[0.203s] [  5%] Built target config_reader
+[0.205s] [ 10%] [32mBuilding CXX object src/common/CMakeFiles/mathlibs.dir/math/curve.cpp.o[0m
+[0.205s] [ 13%] Built target osqp_test
+[0.218s] [ 18%] Built target global_planner
+[0.220s] [ 27%] Built target pnc_map_creator
+[0.231s] [ 32%] Built target global_path_server
+[0.234s] [ 37%] Built target pnc_map_server
+[1.700s] [01m[K/home/xxz/planning_with_ROS2_course/src/planning/src/common/math/curve.cpp:[m[K In static member function ‘[01m[Kstatic void Planning::Curve::cartesian_to_frent(const double&, const double&, const double&, const double&, const double&, const double&, const double&, const double&, const double&, const double&, const double&, const double&, double&, double&, double&, double&, double&, double&, double&, double&)[m[K’:
+[1.701s] [01m[K/home/xxz/planning_with_ROS2_course/src/planning/src/common/math/curve.cpp:49:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kddl_dt[m[K’
+[1.701s]    49 | l
+[1.701s]       |  [01;31m[K^[m[K
+[1.701s]       |  [32m[K;[m[K
+[1.701s]    50 |         // 计算 ddl/dt
+[1.701s]    51 |         [32m[Kddl_dt[m[K = a * sin_delta_theta;
+[1.701s]       |         [32m[K~~~~~~[m[K
+[1.701s] [01m[K/home/xxz/planning_with_ROS2_course/src/planning/src/common/math/curve.cpp:49:1:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[1.701s]    49 | [01;35m[Kl[m[K
+[1.701s]       | [01;35m[K^[m[K
+[1.701s] [01m[K/home/xxz/planning_with_ROS2_course/src/planning/src/common/math/curve.cpp:18:148:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kddl_dt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.701s]    18 |                                     double &s, double &ds_dt,  double &dds_dt,  double &l,  double &dl_ds,  double &dl_dt, double &ddl_ds, [01;35m[Kdouble &ddl_dt[m[K)
+[1.702s]       |                                                                                                                                            [01;35m[K~~~~~~~~^~~~~~[m[K
+[1.993s] gmake[2]: *** [src/common/CMakeFiles/mathlibs.dir/build.make:79：src/common/CMakeFiles/mathlibs.dir/math/curve.cpp.o] 错误 1
+[1.993s] gmake[1]: *** [CMakeFiles/Makefile2:423：src/common/CMakeFiles/mathlibs.dir/all] 错误 2
+[1.994s] gmake: *** [Makefile:146：all] 错误 2
+[1.996s] Invoked command in '/home/xxz/planning_with_ROS2_course/build/planning' returned '2': CMAKE_PREFIX_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64 /usr/bin/cmake --build /home/xxz/planning_with_ROS2_course/build/planning -- -j32 -l32

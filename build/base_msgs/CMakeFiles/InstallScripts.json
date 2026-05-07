@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/xxz/planning_with_ROS2_course/build/base_msgs/cmake_install.cmake",
+		"/home/xxz/planning_with_ROS2_course/build/base_msgs/base_msgs__py/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

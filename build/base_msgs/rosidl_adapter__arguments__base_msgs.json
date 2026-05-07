@@ -1,0 +1,18 @@
+{
+  "package_name": "base_msgs",
+  "non_idl_tuples": [
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:srv/GlobalPathService.srv",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:srv/PNCMapService.srv",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/LocalPath.msg",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/LocalPathPoint.msg",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/LocalSpeeds.msg",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/LocalSpeedsPoint.msg",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/LocalTrajectory.msg",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/LocalTrajectoryPoint.msg",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/ObsInfo.msg",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/PlotInfo.msg",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/PNCMap.msg",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/Referline.msg",
+    "/home/xxz/planning_with_ROS2_course/src/base_msgs:msg/ReferlinePoint.msg"
+  ]
+}

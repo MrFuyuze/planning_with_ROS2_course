@@ -1,0 +1,13 @@
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:srv/GlobalPathService.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:srv/PNCMapService.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/LocalPath.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/LocalPathPoint.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/LocalSpeeds.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/LocalSpeedsPoint.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/LocalTrajectory.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/LocalTrajectoryPoint.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/ObsInfo.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/PlotInfo.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/PNCMap.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/Referline.idl
+/home/xxz/planning_with_ROS2_course/build/base_msgs/rosidl_adapter/base_msgs:msg/ReferlinePoint.idl

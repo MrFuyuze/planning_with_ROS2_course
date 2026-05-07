@@ -1,0 +1,655 @@
+[0.000000] (-) TimerEvent: {}
+[0.000495] (base_msgs) JobQueued: {'identifier': 'base_msgs', 'dependencies': OrderedDict()}
+[0.000583] (data_plot) JobQueued: {'identifier': 'data_plot', 'dependencies': OrderedDict([('base_msgs', '/home/xxz/planning_with_ROS2_course/install/base_msgs')])}
+[0.000612] (planning) JobQueued: {'identifier': 'planning', 'dependencies': OrderedDict([('base_msgs', '/home/xxz/planning_with_ROS2_course/install/base_msgs')])}
+[0.000643] (base_msgs) JobStarted: {'identifier': 'base_msgs'}
+[0.006269] (base_msgs) JobProgress: {'identifier': 'base_msgs', 'progress': 'cmake'}
+[0.006812] (base_msgs) JobProgress: {'identifier': 'base_msgs', 'progress': 'build'}
+[0.007429] (base_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/xxz/planning_with_ROS2_course/build/base_msgs', '--', '-j32', '-l32'], 'cwd': '/home/xxz/planning_with_ROS2_course/build/base_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'xxz'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('ROS2_WS_INSTALL', '/home/xxz/Desktop/ros2_ws/install'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/usr/local/cuda/lib64:/usr/local/cuda/lib64'), ('HOME', '/home/xxz'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.110.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GK_GL_PATH', '/tmp/gitkraken/gitlens/gitlens-ipc-server-5664-37877.json'), ('APOLLO_ROOT_DIR', '/home/xxz/Document'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2950'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '3304'), ('BUNDLED_DEBUGPY_PATH', '/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5664'), ('COLCON_PREFIX_PATH', '/home/xxz/Desktop/ros2_ws/install:/home/xxz/planning_with_ROS2_course/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'xxz'), ('JOURNAL_STREAM', '8:41337'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'xxz'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS2_PLANNING_COURSE_INSTALL', '/home/xxz/planning_with_ROS2_course/install'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/xxz/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/xxz/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/usr/local/cuda/bin'), ('SESSION_MANAGER', 'local/xxz-ubuntu:@/tmp/.ICE-unix/3276,unix/xxz-ubuntu:/tmp/.ICE-unix/3276'), ('INVOCATION_ID', 'c35cec848f4244bc886901b293716505'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-0bbebcad55ed1d32.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/xxz/.config/Code/User/workspaceStorage/e1b6c18f833621fbeffec13a396570d0/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-f939fb6ccb.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GK_GL_ADDR', 'http://127.0.0.1:37877'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/xxz/planning_with_ROS2_course/build/base_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/xxz/planning_with_ROS2_course/install/data_plot/lib/python3.10/site-packages:/home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages:/home/xxz/Desktop/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/opt/ros/humble')]), 'shell': False}
+[0.036208] (base_msgs) StdoutLine: {'line': b'[  0%] Built target base_msgs__cpp\n'}
+[0.038084] (base_msgs) StdoutLine: {'line': b'[ 12%] Built target base_msgs__rosidl_generator_c\n'}
+[0.040306] (base_msgs) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_base_msgs\n'}
+[0.051122] (base_msgs) StdoutLine: {'line': b'[ 24%] Built target base_msgs__rosidl_typesupport_cpp\n'}
+[0.051421] (base_msgs) StdoutLine: {'line': b'[ 36%] Built target base_msgs__rosidl_typesupport_c\n'}
+[0.051895] (base_msgs) StdoutLine: {'line': b'[ 48%] Built target base_msgs__rosidl_typesupport_introspection_c\n'}
+[0.053140] (base_msgs) StdoutLine: {'line': b'[ 60%] Built target base_msgs__rosidl_typesupport_introspection_cpp\n'}
+[0.053510] (base_msgs) StdoutLine: {'line': b'[ 72%] Built target base_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[0.055163] (base_msgs) StdoutLine: {'line': b'[ 84%] Built target base_msgs__rosidl_typesupport_fastrtps_c\n'}
+[0.063957] (base_msgs) StdoutLine: {'line': b'[ 84%] Built target base_msgs\n'}
+[0.073192] (base_msgs) StdoutLine: {'line': b'[ 85%] Built target base_msgs__py\n'}
+[0.087022] (base_msgs) StdoutLine: {'line': b'[ 96%] Built target base_msgs__rosidl_generator_py\n'}
+[0.098040] (base_msgs) StdoutLine: {'line': b'[ 97%] Built target base_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.098199] (base_msgs) StdoutLine: {'line': b'[ 99%] Built target base_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[0.098532] (base_msgs) StdoutLine: {'line': b'[100%] Built target base_msgs__rosidl_typesupport_c__pyext\n'}
+[0.099854] (-) TimerEvent: {}
+[0.162480] (base_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[0.162860] (base_msgs) StdoutLine: {'line': b'writing base_msgs.egg-info/PKG-INFO\n'}
+[0.162976] (base_msgs) StdoutLine: {'line': b'writing dependency_links to base_msgs.egg-info/dependency_links.txt\n'}
+[0.163070] (base_msgs) StdoutLine: {'line': b'writing top-level names to base_msgs.egg-info/top_level.txt\n'}
+[0.164301] (base_msgs) StdoutLine: {'line': b"reading manifest file 'base_msgs.egg-info/SOURCES.txt'\n"}
+[0.164689] (base_msgs) StdoutLine: {'line': b"writing manifest file 'base_msgs.egg-info/SOURCES.txt'\n"}
+[0.178433] (base_msgs) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_base_msgs_egg\n'}
+[0.184948] (base_msgs) CommandEnded: {'returncode': 0}
+[0.185289] (base_msgs) JobProgress: {'identifier': 'base_msgs', 'progress': 'install'}
+[0.187986] (base_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/xxz/planning_with_ROS2_course/build/base_msgs'], 'cwd': '/home/xxz/planning_with_ROS2_course/build/base_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'xxz'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('ROS2_WS_INSTALL', '/home/xxz/Desktop/ros2_ws/install'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib::/usr/local/cuda/lib64:/usr/local/cuda/lib64'), ('HOME', '/home/xxz'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.110.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GK_GL_PATH', '/tmp/gitkraken/gitlens/gitlens-ipc-server-5664-37877.json'), ('APOLLO_ROOT_DIR', '/home/xxz/Document'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2950'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '3304'), ('BUNDLED_DEBUGPY_PATH', '/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5664'), ('COLCON_PREFIX_PATH', '/home/xxz/Desktop/ros2_ws/install:/home/xxz/planning_with_ROS2_course/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'xxz'), ('JOURNAL_STREAM', '8:41337'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'xxz'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS2_PLANNING_COURSE_INSTALL', '/home/xxz/planning_with_ROS2_course/install'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/xxz/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/xxz/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/usr/local/cuda/bin'), ('SESSION_MANAGER', 'local/xxz-ubuntu:@/tmp/.ICE-unix/3276,unix/xxz-ubuntu:/tmp/.ICE-unix/3276'), ('INVOCATION_ID', 'c35cec848f4244bc886901b293716505'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-0bbebcad55ed1d32.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/xxz/.config/Code/User/workspaceStorage/e1b6c18f833621fbeffec13a396570d0/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-f939fb6ccb.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GK_GL_ADDR', 'http://127.0.0.1:37877'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/xxz/planning_with_ROS2_course/build/base_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/xxz/planning_with_ROS2_course/install/data_plot/lib/python3.10/site-packages:/home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages:/home/xxz/Desktop/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/opt/ros/humble')]), 'shell': False}
+[0.190307] (base_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.190395] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/ament_index/resource_index/rosidl_interfaces/base_msgs\n'}
+[0.190425] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs\n'}
+[0.190448] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv\n'}
+[0.190471] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail\n'}
+[0.190494] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__functions.c\n'}
+[0.190516] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__functions.h\n'}
+[0.190537] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__struct.h\n'}
+[0.190764] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__functions.c\n'}
+[0.190807] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__type_support.h\n'}
+[0.190834] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__type_support.h\n'}
+[0.190859] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__struct.h\n'}
+[0.190883] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__functions.h\n'}
+[0.190906] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/global_path_service.h\n'}
+[0.190942] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/pnc_map_service.h\n'}
+[0.190965] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg\n'}
+[0.190990] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/referline.h\n'}
+[0.191012] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_path.h\n'}
+[0.191034] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.191056] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_trajectory_point.h\n'}
+[0.191079] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail\n'}
+[0.191101] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__type_support.h\n'}
+[0.191123] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__functions.c\n'}
+[0.191145] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__struct.h\n'}
+[0.191167] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__functions.h\n'}
+[0.191512] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__struct.h\n'}
+[0.191557] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__functions.h\n'}
+[0.191585] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__struct.h\n'}
+[0.191611] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__functions.h\n'}
+[0.191634] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__functions.c\n'}
+[0.191657] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__functions.c\n'}
+[0.191679] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__type_support.h\n'}
+[0.191702] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__type_support.h\n'}
+[0.191724] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__type_support.h\n'}
+[0.191746] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__struct.h\n'}
+[0.191768] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__functions.c\n'}
+[0.191790] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__type_support.h\n'}
+[0.191812] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__functions.c\n'}
+[0.191834] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__functions.c\n'}
+[0.191869] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__functions.h\n'}
+[0.191891] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__functions.h\n'}
+[0.191914] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__functions.c\n'}
+[0.191936] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__type_support.h\n'}
+[0.191959] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__functions.h\n'}
+[0.191980] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__functions.c\n'}
+[0.192002] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__functions.c\n'}
+[0.192023] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__struct.h\n'}
+[0.192045] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__struct.h\n'}
+[0.192066] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__functions.h\n'}
+[0.192088] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__struct.h\n'}
+[0.192110] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__functions.h\n'}
+[0.192132] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__type_support.h\n'}
+[0.192153] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__type_support.h\n'}
+[0.192175] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__functions.h\n'}
+[0.192197] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__type_support.h\n'}
+[0.192223] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__struct.h\n'}
+[0.192316] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__functions.c\n'}
+[0.192340] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__type_support.h\n'}
+[0.192362] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__functions.h\n'}
+[0.192385] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__struct.h\n'}
+[0.192406] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__struct.h\n'}
+[0.192428] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__functions.c\n'}
+[0.192450] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__type_support.h\n'}
+[0.192472] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__struct.h\n'}
+[0.192493] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__functions.h\n'}
+[0.192515] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_trajectory.h\n'}
+[0.192538] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/referline_point.h\n'}
+[0.192559] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_speeds.h\n'}
+[0.192581] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/plot_info.h\n'}
+[0.192602] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/obs_info.h\n'}
+[0.192623] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_path_point.h\n'}
+[0.192644] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/pnc_map.h\n'}
+[0.192667] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_speeds_point.h\n'}
+[0.192689] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/library_path.sh\n'}
+[0.192710] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/library_path.dsv\n'}
+[0.192731] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_generator_c.so\n'}
+[0.192753] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs\n'}
+[0.192774] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv\n'}
+[0.192796] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail\n'}
+[0.192818] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__rosidl_typesupport_fastrtps_c.h\n'}
+[0.192840] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__rosidl_typesupport_fastrtps_c.h\n'}
+[0.192862] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg\n'}
+[0.192883] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.192905] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail\n'}
+[0.192926] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__rosidl_typesupport_fastrtps_c.h\n'}
+[0.192949] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__rosidl_typesupport_fastrtps_c.h\n'}
+[0.192970] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__rosidl_typesupport_fastrtps_c.h\n'}
+[0.192994] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__rosidl_typesupport_fastrtps_c.h\n'}
+[0.193016] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__rosidl_typesupport_fastrtps_c.h\n'}
+[0.193037] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__rosidl_typesupport_fastrtps_c.h\n'}
+[0.193058] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__rosidl_typesupport_fastrtps_c.h\n'}
+[0.193079] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__rosidl_typesupport_fastrtps_c.h\n'}
+[0.193101] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__rosidl_typesupport_fastrtps_c.h\n'}
+[0.193122] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__rosidl_typesupport_fastrtps_c.h\n'}
+[0.193143] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__rosidl_typesupport_fastrtps_c.h\n'}
+[0.193165] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[0.193186] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs\n'}
+[0.193210] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv\n'}
+[0.193231] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail\n'}
+[0.193252] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__rosidl_typesupport_introspection_c.h\n'}
+[0.193273] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__type_support.c\n'}
+[0.193296] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__rosidl_typesupport_introspection_c.h\n'}
+[0.193319] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__type_support.c\n'}
+[0.193340] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg\n'}
+[0.193362] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.193383] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail\n'}
+[0.193459] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__rosidl_typesupport_introspection_c.h\n'}
+[0.193481] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__type_support.c\n'}
+[0.193503] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__type_support.c\n'}
+[0.193526] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__type_support.c\n'}
+[0.193547] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__rosidl_typesupport_introspection_c.h\n'}
+[0.193569] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__type_support.c\n'}
+[0.193590] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__type_support.c\n'}
+[0.193611] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__type_support.c\n'}
+[0.193632] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__rosidl_typesupport_introspection_c.h\n'}
+[0.193653] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__rosidl_typesupport_introspection_c.h\n'}
+[0.193676] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__rosidl_typesupport_introspection_c.h\n'}
+[0.193698] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__rosidl_typesupport_introspection_c.h\n'}
+[0.193719] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__type_support.c\n'}
+[0.193740] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__rosidl_typesupport_introspection_c.h\n'}
+[0.193762] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__type_support.c\n'}
+[0.193783] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__rosidl_typesupport_introspection_c.h\n'}
+[0.193855] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__rosidl_typesupport_introspection_c.h\n'}
+[0.193926] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__type_support.c\n'}
+[0.193949] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__rosidl_typesupport_introspection_c.h\n'}
+[0.193971] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__type_support.c\n'}
+[0.193993] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__type_support.c\n'}
+[0.194016] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__rosidl_typesupport_introspection_c.h\n'}
+[0.194038] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_introspection_c.so\n'}
+[0.194060] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_c.so\n'}
+[0.194081] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs\n'}
+[0.194102] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv\n'}
+[0.194124] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail\n'}
+[0.194146] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__builder.hpp\n'}
+[0.194167] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__struct.hpp\n'}
+[0.194242] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__traits.hpp\n'}
+[0.194264] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__type_support.hpp\n'}
+[0.194286] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__builder.hpp\n'}
+[0.194309] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__type_support.hpp\n'}
+[0.194330] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__traits.hpp\n'}
+[0.194351] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__struct.hpp\n'}
+[0.194373] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/pnc_map_service.hpp\n'}
+[0.194429] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/global_path_service.hpp\n'}
+[0.194449] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg\n'}
+[0.194468] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/plot_info.hpp\n'}
+[0.194488] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/referline_point.hpp\n'}
+[0.194510] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_trajectory.hpp\n'}
+[0.194529] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/obs_info.hpp\n'}
+[0.194548] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail\n'}
+[0.194567] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__struct.hpp\n'}
+[0.194588] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__builder.hpp\n'}
+[0.194607] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__struct.hpp\n'}
+[0.194627] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__type_support.hpp\n'}
+[0.194647] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__builder.hpp\n'}
+[0.194666] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__type_support.hpp\n'}
+[0.194685] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__builder.hpp\n'}
+[0.194705] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__builder.hpp\n'}
+[0.194724] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__type_support.hpp\n'}
+[0.194744] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__builder.hpp\n'}
+[0.194763] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__traits.hpp\n'}
+[0.194783] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__struct.hpp\n'}
+[0.194803] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__type_support.hpp\n'}
+[0.194823] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__builder.hpp\n'}
+[0.194843] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__type_support.hpp\n'}
+[0.194863] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__struct.hpp\n'}
+[0.194883] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__struct.hpp\n'}
+[0.194903] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__builder.hpp\n'}
+[0.194922] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__struct.hpp\n'}
+[0.194941] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__traits.hpp\n'}
+[0.194961] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__struct.hpp\n'}
+[0.194981] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__builder.hpp\n'}
+[0.195000] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__builder.hpp\n'}
+[0.195021] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__type_support.hpp\n'}
+[0.195041] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__builder.hpp\n'}
+[0.195060] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__builder.hpp\n'}
+[0.195079] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__traits.hpp\n'}
+[0.195100] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__struct.hpp\n'}
+[0.195121] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__type_support.hpp\n'}
+[0.195140] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__struct.hpp\n'}
+[0.195160] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__traits.hpp\n'}
+[0.195188] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__traits.hpp\n'}
+[0.195210] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__type_support.hpp\n'}
+[0.195231] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__traits.hpp\n'}
+[0.195251] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__struct.hpp\n'}
+[0.195270] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__traits.hpp\n'}
+[0.195289] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__struct.hpp\n'}
+[0.195330] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__traits.hpp\n'}
+[0.195350] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__traits.hpp\n'}
+[0.195374] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__traits.hpp\n'}
+[0.195393] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__traits.hpp\n'}
+[0.195413] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__type_support.hpp\n'}
+[0.195432] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__type_support.hpp\n'}
+[0.195453] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__type_support.hpp\n'}
+[0.195472] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_speeds.hpp\n'}
+[0.195493] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_path.hpp\n'}
+[0.195512] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_path_point.hpp\n'}
+[0.195531] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_speeds_point.hpp\n'}
+[0.195551] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/local_trajectory_point.hpp\n'}
+[0.195570] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/referline.hpp\n'}
+[0.195590] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.195610] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/pnc_map.hpp\n'}
+[0.195629] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs\n'}
+[0.195648] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv\n'}
+[0.195669] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail\n'}
+[0.195689] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195709] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195729] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/dds_fastrtps\n'}
+[0.195750] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg\n'}
+[0.195772] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail\n'}
+[0.195795] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195815] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195835] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195855] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195875] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195895] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195916] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195936] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195956] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195976] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.195995] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.196015] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/dds_fastrtps\n'}
+[0.196035] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.196054] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.196073] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs\n'}
+[0.196094] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv\n'}
+[0.196114] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail\n'}
+[0.196133] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__type_support.cpp\n'}
+[0.196153] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196173] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/global_path_service__type_support.cpp\n'}
+[0.196192] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/srv/detail/pnc_map_service__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196214] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg\n'}
+[0.196234] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail\n'}
+[0.196253] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196272] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__type_support.cpp\n'}
+[0.196292] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196311] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__type_support.cpp\n'}
+[0.196330] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196353] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/obs_info__type_support.cpp\n'}
+[0.196374] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/pnc_map__type_support.cpp\n'}
+[0.196394] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__type_support.cpp\n'}
+[0.196413] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196433] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196454] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path_point__type_support.cpp\n'}
+[0.196474] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196495] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196515] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_path__type_support.cpp\n'}
+[0.196534] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196554] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__type_support.cpp\n'}
+[0.196574] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory_point__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196593] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_speeds_point__type_support.cpp\n'}
+[0.196612] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/plot_info__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196633] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/local_trajectory__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.196652] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline__type_support.cpp\n'}
+[0.196671] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/include/base_msgs/base_msgs/msg/detail/referline_point__type_support.cpp\n'}
+[0.196690] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[0.196710] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_typesupport_cpp.so\n'}
+[0.196730] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/pythonpath.sh\n'}
+[0.196750] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/pythonpath.dsv\n'}
+[0.196769] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs-0.0.0-py3.10.egg-info\n'}
+[0.196789] (base_msgs) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.196809] (base_msgs) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[0.196828] (base_msgs) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.196849] (base_msgs) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[0.196869] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs\n'}
+[0.196890] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/base_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.196912] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/_base_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[0.196932] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/base_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.196952] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/libbase_msgs__rosidl_generator_py.so\n'}
+[0.196972] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/_base_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.196992] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/_base_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.197012] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/base_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.197037] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/srv\n'}
+[0.197057] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/srv/_global_path_service_s.c\n'}
+[0.197077] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/srv/_pnc_map_service.py\n'}
+[0.197097] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/srv/_global_path_service.py\n'}
+[0.197117] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/srv/__init__.py\n'}
+[0.197136] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/srv/_pnc_map_service_s.c\n'}
+[0.197156] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/__init__.py\n'}
+[0.197176] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg\n'}
+[0.197196] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_obs_info_s.c\n'}
+[0.197219] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_path_point_s.c\n'}
+[0.197239] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_trajectory_s.c\n'}
+[0.197259] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_speeds_point_s.c\n'}
+[0.197279] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_referline_s.c\n'}
+[0.197298] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_path_point.py\n'}
+[0.197318] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_trajectory.py\n'}
+[0.197338] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_referline.py\n'}
+[0.197358] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_pnc_map_s.c\n'}
+[0.197378] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_plot_info.py\n'}
+[0.197398] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_path.py\n'}
+[0.197417] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_obs_info.py\n'}
+[0.197437] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_pnc_map.py\n'}
+[0.197456] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_referline_point.py\n'}
+[0.197475] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_path_s.c\n'}
+[0.197497] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_trajectory_point.py\n'}
+[0.197518] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_trajectory_point_s.c\n'}
+[0.197540] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/__init__.py\n'}
+[0.197559] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_plot_info_s.c\n'}
+[0.197579] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_speeds_point.py\n'}
+[0.197599] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_speeds.py\n'}
+[0.197618] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_local_speeds_s.c\n'}
+[0.197638] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg/_referline_point_s.c\n'}
+[0.200033] (-) TimerEvent: {}
+[0.213503] (base_msgs) StdoutLine: {'line': b"Listing '/home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs'...\n"}
+[0.213651] (base_msgs) StdoutLine: {'line': b"Listing '/home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/msg'...\n"}
+[0.213714] (base_msgs) StdoutLine: {'line': b"Listing '/home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/srv'...\n"}
+[0.216478] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/base_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.216688] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/base_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.216951] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages/base_msgs/base_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.217176] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/lib/libbase_msgs__rosidl_generator_py.so\n'}
+[0.217299] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/GlobalPathService.idl\n'}
+[0.217503] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/PNCMapService.idl\n'}
+[0.217588] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalPath.idl\n'}
+[0.217662] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalPathPoint.idl\n'}
+[0.217762] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalSpeeds.idl\n'}
+[0.217848] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalSpeedsPoint.idl\n'}
+[0.217919] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalTrajectory.idl\n'}
+[0.217990] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalTrajectoryPoint.idl\n'}
+[0.218087] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/ObsInfo.idl\n'}
+[0.218178] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/PlotInfo.idl\n'}
+[0.218274] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/PNCMap.idl\n'}
+[0.218358] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/Referline.idl\n'}
+[0.218429] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/ReferlinePoint.idl\n'}
+[0.218520] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/GlobalPathService.srv\n'}
+[0.218590] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/GlobalPathService_Request.msg\n'}
+[0.218658] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/GlobalPathService_Response.msg\n'}
+[0.218726] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/PNCMapService.srv\n'}
+[0.218805] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/PNCMapService_Request.msg\n'}
+[0.218917] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/srv/PNCMapService_Response.msg\n'}
+[0.218987] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalPath.msg\n'}
+[0.219055] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalPathPoint.msg\n'}
+[0.219125] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalSpeeds.msg\n'}
+[0.219204] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalSpeedsPoint.msg\n'}
+[0.219302] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalTrajectory.msg\n'}
+[0.219368] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/LocalTrajectoryPoint.msg\n'}
+[0.219438] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/ObsInfo.msg\n'}
+[0.219507] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/PlotInfo.msg\n'}
+[0.219575] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/PNCMap.msg\n'}
+[0.219643] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/Referline.msg\n'}
+[0.219710] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/msg/ReferlinePoint.msg\n'}
+[0.219778] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/ament_index/resource_index/package_run_dependencies/base_msgs\n'}
+[0.219846] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/ament_index/resource_index/parent_prefix_path/base_msgs\n'}
+[0.219956] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/ament_prefix_path.sh\n'}
+[0.220026] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/ament_prefix_path.dsv\n'}
+[0.220095] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/path.sh\n'}
+[0.220163] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/environment/path.dsv\n'}
+[0.220264] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/local_setup.bash\n'}
+[0.220358] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/local_setup.sh\n'}
+[0.220425] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/local_setup.zsh\n'}
+[0.220495] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/local_setup.dsv\n'}
+[0.220564] (base_msgs) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/package.dsv\n'}
+[0.220633] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/ament_index/resource_index/packages/base_msgs\n'}
+[0.220739] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_generator_cExport.cmake\n'}
+[0.220808] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.220877] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.220947] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.221017] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.221130] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.221195] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_cExport.cmake\n'}
+[0.221267] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.221337] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_generator_cppExport.cmake\n'}
+[0.221398] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.221463] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.221521] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.221580] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.221637] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[0.221696] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.221753] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_generator_pyExport.cmake\n'}
+[0.221810] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/export_base_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.221869] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[0.221926] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.221983] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.222046] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.222111] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.222173] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.222302] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.222367] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgsConfig.cmake\n'}
+[0.222426] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/cmake/base_msgsConfig-version.cmake\n'}
+[0.222485] (base_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/base_msgs/share/base_msgs/package.xml\n'}
+[0.223190] (base_msgs) CommandEnded: {'returncode': 0}
+[0.239267] (base_msgs) JobEnded: {'identifier': 'base_msgs', 'rc': 0}
+[0.239964] (data_plot) JobStarted: {'identifier': 'data_plot'}
+[0.242743] (planning) JobStarted: {'identifier': 'planning'}
+[0.300152] (-) TimerEvent: {}
+[0.399466] (planning) JobProgress: {'identifier': 'planning', 'progress': 'cmake'}
+[0.400100] (planning) JobProgress: {'identifier': 'planning', 'progress': 'build'}
+[0.400326] (planning) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/xxz/planning_with_ROS2_course/build/planning', '--', '-j32', '-l32'], 'cwd': '/home/xxz/planning_with_ROS2_course/build/planning', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'xxz'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('ROS2_WS_INSTALL', '/home/xxz/Desktop/ros2_ws/install'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64'), ('HOME', '/home/xxz'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.110.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GK_GL_PATH', '/tmp/gitkraken/gitlens/gitlens-ipc-server-5664-37877.json'), ('APOLLO_ROOT_DIR', '/home/xxz/Document'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2950'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '3304'), ('BUNDLED_DEBUGPY_PATH', '/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5664'), ('COLCON_PREFIX_PATH', '/home/xxz/Desktop/ros2_ws/install:/home/xxz/planning_with_ROS2_course/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'xxz'), ('JOURNAL_STREAM', '8:41337'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'xxz'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS2_PLANNING_COURSE_INSTALL', '/home/xxz/planning_with_ROS2_course/install'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/xxz/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/xxz/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/usr/local/cuda/bin'), ('SESSION_MANAGER', 'local/xxz-ubuntu:@/tmp/.ICE-unix/3276,unix/xxz-ubuntu:/tmp/.ICE-unix/3276'), ('INVOCATION_ID', 'c35cec848f4244bc886901b293716505'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-0bbebcad55ed1d32.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/xxz/.config/Code/User/workspaceStorage/e1b6c18f833621fbeffec13a396570d0/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-f939fb6ccb.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GK_GL_ADDR', 'http://127.0.0.1:37877'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/xxz/planning_with_ROS2_course/build/planning'), ('LC_ALL', 'en_US.UTF-8'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/xxz/planning_with_ROS2_course/install/data_plot/lib/python3.10/site-packages:/home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages:/home/xxz/Desktop/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/opt/ros/humble')]), 'shell': False}
+[0.401515] (-) TimerEvent: {}
+[0.429547] (planning) StdoutLine: {'line': b'[  5%] Built target config_reader\n'}
+[0.430719] (planning) StdoutLine: {'line': b'[ 10%] Built target osqp_test\n'}
+[0.439928] (planning) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding CXX object src/common/CMakeFiles/mathlibs.dir/math/curve.cpp.o\x1b[0m\n'}
+[0.445525] (planning) StdoutLine: {'line': b'[ 18%] Built target global_planner\n'}
+[0.446150] (planning) StdoutLine: {'line': b'[ 27%] Built target pnc_map_creator\n'}
+[0.460090] (planning) StdoutLine: {'line': b'[ 32%] Built target global_path_server\n'}
+[0.461807] (planning) StdoutLine: {'line': b'[ 37%] Built target pnc_map_server\n'}
+[0.501716] (-) TimerEvent: {}
+[0.602024] (-) TimerEvent: {}
+[0.621027] (data_plot) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/data_plot', 'build', '--build-base', '/home/xxz/planning_with_ROS2_course/build/data_plot/build', 'install', '--record', '/home/xxz/planning_with_ROS2_course/build/data_plot/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/xxz/planning_with_ROS2_course/src/data_plot', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'xxz', 'LC_TIME': 'en_US.UTF-8', 'XDG_SESSION_TYPE': 'x11', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'ROS2_WS_INSTALL': '/home/xxz/Desktop/ros2_ws/install', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64', 'HOME': '/home/xxz', 'CHROME_DESKTOP': 'code.desktop', 'TERM_PROGRAM_VERSION': '1.110.1', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'GK_GL_PATH': '/tmp/gitkraken/gitlens/gitlens-ipc-server-5664-37877.json', 'APOLLO_ROOT_DIR': '/home/xxz/Document', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'en_US.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2950', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '3304', 'BUNDLED_DEBUGPY_PATH': '/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'LIBVIRT_DEFAULT_URI': 'qemu:///system', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5664', 'COLCON_PREFIX_PATH': '/home/xxz/Desktop/ros2_ws/install:/home/xxz/planning_with_ROS2_course/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'xxz', 'JOURNAL_STREAM': '8:41337', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'xxz', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS2_PLANNING_COURSE_INSTALL': '/home/xxz/planning_with_ROS2_course/install', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/home/xxz/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/xxz/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/usr/local/cuda/bin', 'SESSION_MANAGER': 'local/xxz-ubuntu:@/tmp/.ICE-unix/3276,unix/xxz-ubuntu:/tmp/.ICE-unix/3276', 'INVOCATION_ID': 'c35cec848f4244bc886901b293716505', 'PAPERSIZE': 'letter', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'en_US.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-0bbebcad55ed1d32.txt', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/xxz/.config/Code/User/workspaceStorage/e1b6c18f833621fbeffec13a396570d0/ms-python.python/pythonrc.py', 'LC_TELEPHONE': 'en_US.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-f939fb6ccb.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'en_US.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GK_GL_ADDR': 'http://127.0.0.1:37877', 'LC_MEASUREMENT': 'en_US.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'en_US.UTF-8', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/xxz/planning_with_ROS2_course/build/data_plot', 'LC_ALL': 'en_US.UTF-8', 'CUDA_HOME': '/usr/local/cuda', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/xxz/planning_with_ROS2_course/build/data_plot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/xxz/planning_with_ROS2_course/install/data_plot/lib/python3.10/site-packages:/home/xxz/planning_with_ROS2_course/install/data_plot/lib/python3.10/site-packages:/home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages:/home/xxz/Desktop/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'en_US.UTF-8', 'LC_PAPER': 'en_US.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg'}, 'shell': False}
+[0.702138] (-) TimerEvent: {}
+[0.782514] (data_plot) StdoutLine: {'line': b'running egg_info\n'}
+[0.782761] (data_plot) StdoutLine: {'line': b'writing ../../build/data_plot/data_plot.egg-info/PKG-INFO\n'}
+[0.782864] (data_plot) StdoutLine: {'line': b'writing dependency_links to ../../build/data_plot/data_plot.egg-info/dependency_links.txt\n'}
+[0.782933] (data_plot) StdoutLine: {'line': b'writing entry points to ../../build/data_plot/data_plot.egg-info/entry_points.txt\n'}
+[0.782981] (data_plot) StdoutLine: {'line': b'writing requirements to ../../build/data_plot/data_plot.egg-info/requires.txt\n'}
+[0.783014] (data_plot) StdoutLine: {'line': b'writing top-level names to ../../build/data_plot/data_plot.egg-info/top_level.txt\n'}
+[0.784079] (data_plot) StdoutLine: {'line': b"reading manifest file '../../build/data_plot/data_plot.egg-info/SOURCES.txt'\n"}
+[0.784631] (data_plot) StdoutLine: {'line': b"writing manifest file '../../build/data_plot/data_plot.egg-info/SOURCES.txt'\n"}
+[0.784696] (data_plot) StdoutLine: {'line': b'running build\n'}
+[0.784728] (data_plot) StdoutLine: {'line': b'running build_py\n'}
+[0.784824] (data_plot) StdoutLine: {'line': b'running install\n'}
+[0.785036] (data_plot) StdoutLine: {'line': b'running install_lib\n'}
+[0.786442] (data_plot) StdoutLine: {'line': b'running install_data\n'}
+[0.786516] (data_plot) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.787686] (data_plot) StdoutLine: {'line': b"removing '/home/xxz/planning_with_ROS2_course/install/data_plot/lib/python3.10/site-packages/data_plot-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[0.787840] (data_plot) StdoutLine: {'line': b'Copying ../../build/data_plot/data_plot.egg-info to /home/xxz/planning_with_ROS2_course/install/data_plot/lib/python3.10/site-packages/data_plot-0.0.0-py3.10.egg-info\n'}
+[0.788264] (data_plot) StdoutLine: {'line': b'running install_scripts\n'}
+[0.802327] (-) TimerEvent: {}
+[0.802592] (data_plot) StdoutLine: {'line': b'Installing data_plot script to /home/xxz/planning_with_ROS2_course/install/data_plot/lib/data_plot\n'}
+[0.802795] (data_plot) StdoutLine: {'line': b"writing list of installed files to '/home/xxz/planning_with_ROS2_course/build/data_plot/install.log'\n"}
+[0.817662] (data_plot) CommandEnded: {'returncode': 0}
+[0.820935] (data_plot) JobEnded: {'identifier': 'data_plot', 'rc': 0}
+[0.902415] (-) TimerEvent: {}
+[1.002657] (-) TimerEvent: {}
+[1.102970] (-) TimerEvent: {}
+[1.203224] (-) TimerEvent: {}
+[1.303559] (-) TimerEvent: {}
+[1.403816] (-) TimerEvent: {}
+[1.504064] (-) TimerEvent: {}
+[1.604399] (-) TimerEvent: {}
+[1.704647] (-) TimerEvent: {}
+[1.804961] (-) TimerEvent: {}
+[1.905305] (-) TimerEvent: {}
+[2.005569] (-) TimerEvent: {}
+[2.105820] (-) TimerEvent: {}
+[2.132933] (planning) StdoutLine: {'line': b'[ 40%] \x1b[1m\x1b[32mLinking CXX shared library libmathlibs.so\x1b[0m\n'}
+[2.206003] (-) TimerEvent: {}
+[2.306235] (-) TimerEvent: {}
+[2.391609] (planning) StdoutLine: {'line': b'[ 43%] Built target mathlibs\n'}
+[2.406366] (-) TimerEvent: {}
+[2.407583] (planning) StdoutLine: {'line': b'[ 45%] \x1b[1m\x1b[32mLinking CXX shared library libvehicle_info.so\x1b[0m\n'}
+[2.408242] (planning) StdoutLine: {'line': b'[ 48%] \x1b[1m\x1b[32mLinking CXX shared library libreference_line.so\x1b[0m\n'}
+[2.506457] (-) TimerEvent: {}
+[2.559472] (planning) StdoutLine: {'line': b'[ 54%] Built target vehicle_info\n'}
+[2.573598] (planning) StdoutLine: {'line': b'[ 59%] \x1b[1m\x1b[32mLinking CXX executable obs_move_cmd\x1b[0m\n'}
+[2.573713] (planning) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object src/decision_center/CMakeFiles/decision_center.dir/decision_center.cpp.o\x1b[0m\n'}
+[2.573745] (planning) StdoutLine: {'line': b'[ 62%] \x1b[1m\x1b[32mLinking CXX executable car_move_cmd\x1b[0m\n'}
+[2.578460] (planning) StdoutLine: {'line': b'[ 67%] Built target reference_line\n'}
+[2.606591] (-) TimerEvent: {}
+[2.706858] (-) TimerEvent: {}
+[2.760431] (planning) StdoutLine: {'line': b'[ 70%] Built target obs_move_cmd\n'}
+[2.807035] (-) TimerEvent: {}
+[2.907288] (-) TimerEvent: {}
+[2.913417] (planning) StdoutLine: {'line': b'[ 72%] Built target car_move_cmd\n'}
+[3.007377] (-) TimerEvent: {}
+[3.107660] (-) TimerEvent: {}
+[3.207906] (-) TimerEvent: {}
+[3.308123] (-) TimerEvent: {}
+[3.408375] (-) TimerEvent: {}
+[3.508577] (-) TimerEvent: {}
+[3.608798] (-) TimerEvent: {}
+[3.709048] (-) TimerEvent: {}
+[3.809282] (-) TimerEvent: {}
+[3.909496] (-) TimerEvent: {}
+[4.009743] (-) TimerEvent: {}
+[4.110064] (-) TimerEvent: {}
+[4.210394] (-) TimerEvent: {}
+[4.310637] (-) TimerEvent: {}
+[4.410876] (-) TimerEvent: {}
+[4.510491] (planning) StdoutLine: {'line': b'[ 75%] \x1b[1m\x1b[32mLinking CXX shared library libdecision_center.so\x1b[0m\n'}
+[4.510929] (-) TimerEvent: {}
+[4.585311] (planning) StdoutLine: {'line': b'[ 75%] Built target decision_center\n'}
+[4.606712] (planning) StdoutLine: {'line': b'[ 78%] \x1b[1m\x1b[32mLinking CXX shared library liblocal_planner.so\x1b[0m\n'}
+[4.611093] (-) TimerEvent: {}
+[4.711360] (-) TimerEvent: {}
+[4.753891] (planning) StdoutLine: {'line': b'[ 91%] Built target local_planner\n'}
+[4.772505] (planning) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding CXX object src/planning_process/CMakeFiles/planning_process.dir/planning_process.cpp.o\x1b[0m\n'}
+[4.811530] (-) TimerEvent: {}
+[4.911791] (-) TimerEvent: {}
+[5.012012] (-) TimerEvent: {}
+[5.112272] (-) TimerEvent: {}
+[5.212488] (-) TimerEvent: {}
+[5.312807] (-) TimerEvent: {}
+[5.413054] (-) TimerEvent: {}
+[5.513273] (-) TimerEvent: {}
+[5.613505] (-) TimerEvent: {}
+[5.713750] (-) TimerEvent: {}
+[5.814006] (-) TimerEvent: {}
+[5.914293] (-) TimerEvent: {}
+[6.014511] (-) TimerEvent: {}
+[6.114754] (-) TimerEvent: {}
+[6.214968] (-) TimerEvent: {}
+[6.315322] (-) TimerEvent: {}
+[6.415643] (-) TimerEvent: {}
+[6.515985] (-) TimerEvent: {}
+[6.616346] (-) TimerEvent: {}
+[6.716671] (-) TimerEvent: {}
+[6.817016] (-) TimerEvent: {}
+[6.917295] (-) TimerEvent: {}
+[7.017537] (-) TimerEvent: {}
+[7.117776] (-) TimerEvent: {}
+[7.218088] (-) TimerEvent: {}
+[7.318253] (-) TimerEvent: {}
+[7.418472] (-) TimerEvent: {}
+[7.518711] (-) TimerEvent: {}
+[7.618955] (-) TimerEvent: {}
+[7.719265] (-) TimerEvent: {}
+[7.819504] (-) TimerEvent: {}
+[7.919757] (-) TimerEvent: {}
+[8.020071] (-) TimerEvent: {}
+[8.120290] (-) TimerEvent: {}
+[8.220608] (-) TimerEvent: {}
+[8.320936] (-) TimerEvent: {}
+[8.421260] (-) TimerEvent: {}
+[8.521501] (-) TimerEvent: {}
+[8.621865] (-) TimerEvent: {}
+[8.722120] (-) TimerEvent: {}
+[8.822381] (-) TimerEvent: {}
+[8.922609] (-) TimerEvent: {}
+[9.022849] (-) TimerEvent: {}
+[9.123073] (-) TimerEvent: {}
+[9.223288] (-) TimerEvent: {}
+[9.323524] (-) TimerEvent: {}
+[9.423742] (-) TimerEvent: {}
+[9.524061] (-) TimerEvent: {}
+[9.624361] (-) TimerEvent: {}
+[9.724587] (-) TimerEvent: {}
+[9.824833] (-) TimerEvent: {}
+[9.925185] (-) TimerEvent: {}
+[10.025446] (-) TimerEvent: {}
+[10.125685] (-) TimerEvent: {}
+[10.225911] (-) TimerEvent: {}
+[10.326193] (-) TimerEvent: {}
+[10.426409] (-) TimerEvent: {}
+[10.526665] (-) TimerEvent: {}
+[10.626907] (-) TimerEvent: {}
+[10.727207] (-) TimerEvent: {}
+[10.827427] (-) TimerEvent: {}
+[10.927659] (-) TimerEvent: {}
+[11.027895] (-) TimerEvent: {}
+[11.128226] (-) TimerEvent: {}
+[11.228576] (-) TimerEvent: {}
+[11.328916] (-) TimerEvent: {}
+[11.429221] (-) TimerEvent: {}
+[11.529456] (-) TimerEvent: {}
+[11.629664] (-) TimerEvent: {}
+[11.729871] (-) TimerEvent: {}
+[11.830124] (-) TimerEvent: {}
+[11.930481] (-) TimerEvent: {}
+[12.030703] (-) TimerEvent: {}
+[12.130918] (-) TimerEvent: {}
+[12.231235] (-) TimerEvent: {}
+[12.331468] (-) TimerEvent: {}
+[12.382116] (planning) StdoutLine: {'line': b'[ 97%] \x1b[1m\x1b[32mLinking CXX executable planning_process\x1b[0m\n'}
+[12.431570] (-) TimerEvent: {}
+[12.531796] (-) TimerEvent: {}
+[12.632042] (-) TimerEvent: {}
+[12.732290] (-) TimerEvent: {}
+[12.778977] (planning) StdoutLine: {'line': b'[100%] Built target planning_process\n'}
+[12.783924] (planning) CommandEnded: {'returncode': 0}
+[12.784330] (planning) JobProgress: {'identifier': 'planning', 'progress': 'install'}
+[12.784541] (planning) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/xxz/planning_with_ROS2_course/build/planning'], 'cwd': '/home/xxz/planning_with_ROS2_course/build/planning', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'xxz'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('ROS2_WS_INSTALL', '/home/xxz/Desktop/ros2_ws/install'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64'), ('HOME', '/home/xxz'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.110.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GK_GL_PATH', '/tmp/gitkraken/gitlens/gitlens-ipc-server-5664-37877.json'), ('APOLLO_ROOT_DIR', '/home/xxz/Document'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2950'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '3304'), ('BUNDLED_DEBUGPY_PATH', '/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('LIBVIRT_DEFAULT_URI', 'qemu:///system'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5664'), ('COLCON_PREFIX_PATH', '/home/xxz/Desktop/ros2_ws/install:/home/xxz/planning_with_ROS2_course/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'xxz'), ('JOURNAL_STREAM', '8:41337'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'xxz'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS2_PLANNING_COURSE_INSTALL', '/home/xxz/planning_with_ROS2_course/install'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/xxz/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/xxz/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda/bin:/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/usr/local/cuda/bin'), ('SESSION_MANAGER', 'local/xxz-ubuntu:@/tmp/.ICE-unix/3276,unix/xxz-ubuntu:/tmp/.ICE-unix/3276'), ('INVOCATION_ID', 'c35cec848f4244bc886901b293716505'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/xxz/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-0bbebcad55ed1d32.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/xxz/.config/Code/User/workspaceStorage/e1b6c18f833621fbeffec13a396570d0/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-f939fb6ccb.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GK_GL_ADDR', 'http://127.0.0.1:37877'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/xxz/planning_with_ROS2_course/build/planning'), ('LC_ALL', 'en_US.UTF-8'), ('CUDA_HOME', '/usr/local/cuda'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/xxz/planning_with_ROS2_course/install/data_plot/lib/python3.10/site-packages:/home/xxz/planning_with_ROS2_course/install/base_msgs/local/lib/python3.10/dist-packages:/home/xxz/Desktop/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/opt/ros/humble')]), 'shell': False}
+[12.787441] (planning) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.787703] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/libconfig_reader.so\n'}
+[12.787928] (planning) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/planning/lib/libmathlibs.so\n'}
+[12.791335] (planning) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/xxz/planning_with_ROS2_course/install/planning/lib/libmathlibs.so" to ""\n'}
+[12.791439] (planning) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/planning/lib/libdecision_center.so\n'}
+[12.791690] (planning) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/xxz/planning_with_ROS2_course/install/planning/lib/libdecision_center.so" to ""\n'}
+[12.791789] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/libpnc_map_creator.so\n'}
+[12.791880] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/pnc_map_server\n'}
+[12.792042] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/libglobal_planner.so\n'}
+[12.792133] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/global_path_server\n'}
+[12.792284] (planning) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/planning/lib/liblocal_planner.so\n'}
+[12.792685] (planning) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/xxz/planning_with_ROS2_course/install/planning/lib/liblocal_planner.so" to ""\n'}
+[12.792752] (planning) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/planning/lib/libreference_line.so\n'}
+[12.793437] (planning) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/xxz/planning_with_ROS2_course/install/planning/lib/libreference_line.so" to ""\n'}
+[12.793515] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/osqp_test\n'}
+[12.793666] (planning) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/planning/lib/libvehicle_info.so\n'}
+[12.793886] (planning) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/xxz/planning_with_ROS2_course/install/planning/lib/libvehicle_info.so" to ""\n'}
+[12.793955] (planning) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/planning_process\n'}
+[12.796570] (planning) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/xxz/planning_with_ROS2_course/install/planning/lib/planning/planning_process" to ""\n'}
+[12.796677] (planning) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/car_move_cmd\n'}
+[12.798503] (planning) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/xxz/planning_with_ROS2_course/install/planning/lib/planning/car_move_cmd" to ""\n'}
+[12.798539] (planning) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/obs_move_cmd\n'}
+[12.799019] (planning) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/xxz/planning_with_ROS2_course/install/planning/lib/planning/obs_move_cmd" to ""\n'}
+[12.799062] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/config\n'}
+[12.799085] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/config/planning_dynamic_obs_config.yaml\n'}
+[12.799106] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/config/scenario_config.yaml\n'}
+[12.799128] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/config/planning_static_obs_config.yaml\n'}
+[12.799179] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/config/planning_onlane_obs_config.yaml\n'}
+[12.799272] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/launch\n'}
+[12.799312] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/launch/move_cmd_launch.py\n'}
+[12.799335] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/launch/planning_launch.py\n'}
+[12.799368] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf\n'}
+[12.799396] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/obs_car\n'}
+[12.799425] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/obs_car/obs_car.xacro\n'}
+[12.799448] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car\n'}
+[12.799485] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car/car_camera.xacro\n'}
+[12.799510] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car/car_radar.xacro\n'}
+[12.799531] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car/car_wheels.xacro\n'}
+[12.799551] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car/car_base.xacro\n'}
+[12.799573] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car/car.xacro\n'}
+[12.799594] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/rviz\n'}
+[12.799614] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/rviz/planning.rviz\n'}
+[12.799635] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/ament_index/resource_index/package_run_dependencies/planning\n'}
+[12.799657] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/ament_index/resource_index/parent_prefix_path/planning\n'}
+[12.799678] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/environment/ament_prefix_path.sh\n'}
+[12.799698] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/environment/ament_prefix_path.dsv\n'}
+[12.799718] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/environment/path.sh\n'}
+[12.799738] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/environment/path.dsv\n'}
+[12.799759] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/local_setup.bash\n'}
+[12.799778] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/local_setup.sh\n'}
+[12.799797] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/local_setup.zsh\n'}
+[12.799821] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/local_setup.dsv\n'}
+[12.799842] (planning) StdoutLine: {'line': b'-- Installing: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/package.dsv\n'}
+[12.799863] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/ament_index/resource_index/packages/planning\n'}
+[12.799885] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/cmake/planningConfig.cmake\n'}
+[12.799905] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/cmake/planningConfig-version.cmake\n'}
+[12.799926] (planning) StdoutLine: {'line': b'-- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/package.xml\n'}
+[12.800621] (planning) CommandEnded: {'returncode': 0}
+[12.809543] (planning) JobEnded: {'identifier': 'planning', 'rc': 0}
+[12.809827] (-) EventReactorShutdown: {}

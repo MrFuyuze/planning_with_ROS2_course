@@ -1,0 +1,24 @@
+[  5%] Built target config_reader
+[ 10%] [32mBuilding CXX object src/common/CMakeFiles/mathlibs.dir/math/curve.cpp.o[0m
+[ 13%] Built target osqp_test
+[ 18%] Built target global_planner
+[ 27%] Built target pnc_map_creator
+[ 32%] Built target global_path_server
+[ 37%] Built target pnc_map_server
+[01m[K/home/xxz/planning_with_ROS2_course/src/planning/src/common/math/curve.cpp:[m[K In static member function ‘[01m[Kstatic void Planning::Curve::cartesian_to_frent(const double&, const double&, const double&, const double&, const double&, const double&, const double&, const double&, const double&, const double&, const double&, const double&, double&, double&, double&, double&, double&, double&, double&, double&)[m[K’:
+[01m[K/home/xxz/planning_with_ROS2_course/src/planning/src/common/math/curve.cpp:49:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kddl_dt[m[K’
+   49 | l
+      |  [01;31m[K^[m[K
+      |  [32m[K;[m[K
+   50 |         // 计算 ddl/dt
+   51 |         [32m[Kddl_dt[m[K = a * sin_delta_theta;
+      |         [32m[K~~~~~~[m[K
+[01m[K/home/xxz/planning_with_ROS2_course/src/planning/src/common/math/curve.cpp:49:1:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   49 | [01;35m[Kl[m[K
+      | [01;35m[K^[m[K
+[01m[K/home/xxz/planning_with_ROS2_course/src/planning/src/common/math/curve.cpp:18:148:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kddl_dt[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   18 |                                     double &s, double &ds_dt,  double &dds_dt,  double &l,  double &dl_ds,  double &dl_dt, double &ddl_ds, [01;35m[Kdouble &ddl_dt[m[K)
+      |                                                                                                                                            [01;35m[K~~~~~~~~^~~~~~[m[K
+gmake[2]: *** [src/common/CMakeFiles/mathlibs.dir/build.make:79：src/common/CMakeFiles/mathlibs.dir/math/curve.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:423：src/common/CMakeFiles/mathlibs.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

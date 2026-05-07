@@ -1,0 +1,72 @@
+[0.148s] Invoking command in '/home/xxz/planning_with_ROS2_course/build/planning': CMAKE_PREFIX_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64 /usr/bin/cmake --build /home/xxz/planning_with_ROS2_course/build/planning -- -j32 -l32
+[0.173s] [  5%] Built target config_reader
+[0.175s] [ 10%] Built target osqp_test
+[0.176s] [ 18%] Built target mathlibs
+[0.187s] [ 24%] Built target global_planner
+[0.189s] [ 27%] [32mBuilding CXX object src/pnc_map_creator/CMakeFiles/pnc_map_creator.dir/pnc_map_straight/pnc_map_creator_straight.cpp.o[0m
+[0.191s] [ 35%] Built target vehicle_info
+[0.193s] [ 43%] Built target reference_line
+[0.199s] [ 48%] Built target global_path_server
+[0.203s] [ 54%] Built target decision_center
+[0.204s] [ 59%] Built target car_move_cmd
+[0.204s] [ 64%] Built target obs_move_cmd
+[0.221s] [ 81%] Built target local_planner
+[0.241s] [ 89%] Built target planning_process
+[1.996s] [ 91%] [1m[32mLinking CXX shared library libpnc_map_creator.so[0m
+[2.087s] [ 94%] Built target pnc_map_creator
+[2.100s] [ 97%] [1m[32mLinking CXX executable pnc_map_server[0m
+[2.256s] [100%] Built target pnc_map_server
+[2.261s] Invoked command in '/home/xxz/planning_with_ROS2_course/build/planning' returned '0': CMAKE_PREFIX_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64 /usr/bin/cmake --build /home/xxz/planning_with_ROS2_course/build/planning -- -j32 -l32
+[2.262s] Invoking command in '/home/xxz/planning_with_ROS2_course/build/planning': CMAKE_PREFIX_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64 /usr/bin/cmake --install /home/xxz/planning_with_ROS2_course/build/planning
+[2.265s] -- Install configuration: ""
+[2.266s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/libconfig_reader.so
+[2.266s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/libmathlibs.so
+[2.266s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/libdecision_center.so
+[2.266s] -- Installing: /home/xxz/planning_with_ROS2_course/install/planning/lib/libpnc_map_creator.so
+[2.266s] -- Set non-toolchain portion of runtime path of "/home/xxz/planning_with_ROS2_course/install/planning/lib/libpnc_map_creator.so" to ""
+[2.266s] -- Installing: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/pnc_map_server
+[2.267s] -- Set non-toolchain portion of runtime path of "/home/xxz/planning_with_ROS2_course/install/planning/lib/planning/pnc_map_server" to ""
+[2.267s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/libglobal_planner.so
+[2.267s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/global_path_server
+[2.267s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/liblocal_planner.so
+[2.267s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/libreference_line.so
+[2.268s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/osqp_test
+[2.268s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/libvehicle_info.so
+[2.268s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/planning_process
+[2.268s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/car_move_cmd
+[2.268s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/lib/planning/obs_move_cmd
+[2.268s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/config
+[2.268s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/config/planning_dynamic_obs_config.yaml
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/config/scenario_config.yaml
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/config/planning_static_obs_config.yaml
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/config/planning_onlane_obs_config.yaml
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/launch
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/launch/move_cmd_launch.py
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/launch/planning_launch.py
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/obs_car
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/obs_car/obs_car.xacro
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car/car_camera.xacro
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car/car_radar.xacro
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car/car_wheels.xacro
+[2.269s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car/car_base.xacro
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/urdf/main_car/car.xacro
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/rviz
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/rviz/planning.rviz
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/ament_index/resource_index/package_run_dependencies/planning
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/ament_index/resource_index/parent_prefix_path/planning
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/environment/ament_prefix_path.sh
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/environment/ament_prefix_path.dsv
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/environment/path.sh
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/environment/path.dsv
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/local_setup.bash
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/local_setup.sh
+[2.270s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/local_setup.zsh
+[2.271s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/local_setup.dsv
+[2.271s] -- Installing: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/package.dsv
+[2.271s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/ament_index/resource_index/packages/planning
+[2.271s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/cmake/planningConfig.cmake
+[2.271s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/cmake/planningConfig-version.cmake
+[2.271s] -- Up-to-date: /home/xxz/planning_with_ROS2_course/install/planning/share/planning/package.xml
+[2.271s] Invoked command in '/home/xxz/planning_with_ROS2_course/build/planning' returned '0': CMAKE_PREFIX_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs:/home/xxz/planning_with_ROS2_course/install/planning:/home/xxz/Desktop/ros2_ws/install/my_cpp_pkg:/home/xxz/planning_with_ROS2_course/install/data_plot:/home/xxz/Desktop/ros2_ws/install/my_py_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/xxz/planning_with_ROS2_course/install/base_msgs/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/Desktop/ros2_ws/install/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/home/xxz/planning_with_ROS2_course/install/planning/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda/lib64:/usr/local/cuda/lib64 /usr/bin/cmake --install /home/xxz/planning_with_ROS2_course/build/planning

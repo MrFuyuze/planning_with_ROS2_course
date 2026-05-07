@@ -1,0 +1,7 @@
+[  5%] Built target config_reader
+[ 10%] [32mBuilding CXX object src/common/CMakeFiles/mathlibs.dir/math/curve.cpp.o[0m
+[ 13%] Built target osqp_test
+[ 18%] Built target global_planner
+[ 27%] Built target pnc_map_creator
+[ 32%] Built target global_path_server
+[ 37%] Built target pnc_map_server

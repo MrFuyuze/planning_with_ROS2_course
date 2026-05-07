@@ -1,0 +1,482 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-0dad5b33ac093509f6be.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						10,
+						14
+					]
+				},
+				{
+					"build" : "src/common",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.common-383356ae530d250264d8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "src/common",
+					"targetIndexes" : 
+					[
+						1,
+						6
+					]
+				},
+				{
+					"build" : "src/decision_center",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.decision_center-e1f5425861d4eb4f183c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "src/decision_center",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "src/pnc_map_creator",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.pnc_map_creator-e02a796ffa94c577ed46.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 3,
+					"source" : "src/pnc_map_creator",
+					"targetIndexes" : 
+					[
+						11,
+						12
+					]
+				},
+				{
+					"build" : "src/global_planner",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.global_planner-48f90408db7e79086afe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 4,
+					"source" : "src/global_planner",
+					"targetIndexes" : 
+					[
+						3,
+						4
+					]
+				},
+				{
+					"build" : "src/local_planner",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.local_planner-aa370a5ad954b93ef148.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 5,
+					"source" : "src/local_planner",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "src/reference_line",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.reference_line-ab9d5678fca7a551d938.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 6,
+					"source" : "src/reference_line",
+					"targetIndexes" : 
+					[
+						13
+					]
+				},
+				{
+					"build" : "src/test",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.test-09a80e8620b4c3b73ac6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 7,
+					"source" : "src/test",
+					"targetIndexes" : 
+					[
+						8
+					]
+				},
+				{
+					"build" : "src/vehicle_info",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.vehicle_info-7d20100ff36fc91c57f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 8,
+					"source" : "src/vehicle_info",
+					"targetIndexes" : 
+					[
+						15
+					]
+				},
+				{
+					"build" : "src/planning_process",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.planning_process-395453ae6783bd181389.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 9,
+					"source" : "src/planning_process",
+					"targetIndexes" : 
+					[
+						9
+					]
+				},
+				{
+					"build" : "src/move_cmd",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src.move_cmd-e6526a477a947eab93a6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "4.1"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 10,
+					"source" : "src/move_cmd",
+					"targetIndexes" : 
+					[
+						0,
+						7
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "planning",
+					"targetIndexes" : 
+					[
+						10,
+						14
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "common",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						6
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "decision_center",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "pnc_map_creator",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						11,
+						12
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "global_planner",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3,
+						4
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						5
+					],
+					"name" : "local_planner",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						6
+					],
+					"name" : "reference_line",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						13
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						7
+					],
+					"name" : "test",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						8
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						8
+					],
+					"name" : "vehicle_info",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						15
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						9
+					],
+					"name" : "planning_process",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						9
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						10
+					],
+					"name" : "move_cmd",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 10,
+					"id" : "car_move_cmd::@cec872b6cd75951f118b",
+					"jsonFile" : "target-car_move_cmd-b5c163629a808fe6b600.json",
+					"name" : "car_move_cmd",
+					"projectIndex" : 10
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "config_reader::@af79f3804eddddbfa7f1",
+					"jsonFile" : "target-config_reader-60a71fbaa68cd6b4be89.json",
+					"name" : "config_reader",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "decision_center::@1bcb7a886c079bd84f43",
+					"jsonFile" : "target-decision_center-787ddcd7d084699e858a.json",
+					"name" : "decision_center",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "global_path_server::@a20f607cc12154404d96",
+					"jsonFile" : "target-global_path_server-38457a537fd84dca2ee2.json",
+					"name" : "global_path_server",
+					"projectIndex" : 4
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "global_planner::@a20f607cc12154404d96",
+					"jsonFile" : "target-global_planner-6d41fa27d281147e7993.json",
+					"name" : "global_planner",
+					"projectIndex" : 4
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "local_planner::@cdee42f20af7897c9c84",
+					"jsonFile" : "target-local_planner-18d98be7d497096f5b4e.json",
+					"name" : "local_planner",
+					"projectIndex" : 5
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "mathlibs::@af79f3804eddddbfa7f1",
+					"jsonFile" : "target-mathlibs-8e4deb5128039e62cf14.json",
+					"name" : "mathlibs",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 10,
+					"id" : "obs_move_cmd::@cec872b6cd75951f118b",
+					"jsonFile" : "target-obs_move_cmd-87251901c469d4f4d942.json",
+					"name" : "obs_move_cmd",
+					"projectIndex" : 10
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "osqp_test::@b7fcbc08bf8df37e9c1b",
+					"jsonFile" : "target-osqp_test-f7cd56834d8560fba3db.json",
+					"name" : "osqp_test",
+					"projectIndex" : 7
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "planning_process::@7f6d08f3b5f751c4407d",
+					"jsonFile" : "target-planning_process-91f375cb0c651f68a70a.json",
+					"name" : "planning_process",
+					"projectIndex" : 9
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "planning_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-planning_uninstall-80f0f8628b3f3afbe737.json",
+					"name" : "planning_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "pnc_map_creator::@5e20e04eb83558ee8eab",
+					"jsonFile" : "target-pnc_map_creator-705dd75531ff89277c72.json",
+					"name" : "pnc_map_creator",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "pnc_map_server::@5e20e04eb83558ee8eab",
+					"jsonFile" : "target-pnc_map_server-9318f9e121958c69388f.json",
+					"name" : "pnc_map_server",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "reference_line::@b4f8f167b485afe84056",
+					"jsonFile" : "target-reference_line-03c26513d3083e6fffea.json",
+					"name" : "reference_line",
+					"projectIndex" : 6
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-50b3a454f0d2e49dbc09.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "vehicle_info::@ebdaead5d1a9e71100cc",
+					"jsonFile" : "target-vehicle_info-06f0d7253f53300cfaf5.json",
+					"name" : "vehicle_info",
+					"projectIndex" : 8
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/xxz/planning_with_ROS2_course/build/planning",
+		"source" : "/home/xxz/planning_with_ROS2_course/src/planning"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
